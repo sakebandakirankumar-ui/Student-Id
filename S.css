@@ -17,8 +17,6 @@ button{
     color:white;
     padding:10px 20px;
     border:solid black 1px;
-    border-radius:5px;
-    cursor:pointer;
 }
 img{
     border-radius:70%;
@@ -27,4 +25,5 @@ img{
 }
 .details{
     margin-top:-10px;
+    
 }
